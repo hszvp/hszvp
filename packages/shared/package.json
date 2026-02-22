@@ -1,0 +1,16 @@
+{
+  "name": "@infoluck/shared",
+  "version": "0.0.1",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "echo 'shared build noop'",
+    "lint": "echo 'shared lint noop'",
+    "test": "echo 'shared test noop'",
+    "format": "echo 'shared format noop'"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}

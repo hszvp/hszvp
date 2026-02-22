@@ -1,0 +1,5 @@
+body { font-family: ui-sans-serif, system-ui; margin: 0; background: #fafafa; color: #111; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+.card { background: white; border-radius: 12px; padding: 16px; margin-bottom: 12px; border: 1px solid #eee; }
+.btn { background: black; color: white; border: none; border-radius: 8px; padding: 10px 14px; }
+input, select { width: 100%; padding: 10px; margin: 6px 0; border: 1px solid #ddd; border-radius: 8px; }
